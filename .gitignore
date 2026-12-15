@@ -1,0 +1,6 @@
+.reference/
+node_modules/
+dist/
+.vercel/
+.env*
+.qa/
